@@ -1,0 +1,6 @@
+Annotation Quality Report
+-------------------------
+Total records: 5
+Positive: 2
+Negative: 2
+Neutral: 1
